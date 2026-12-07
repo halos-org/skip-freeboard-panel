@@ -177,7 +177,7 @@ describe('Skip Freeboard panel plugin', () => {
     const [panel] = manifest.panels
     expect(panel.type).toBe('iframe')
     expect(panel.url).toBe(`${SKIP_URL}?embed=1`)
-    expect(panel.lifecycle).toBe('keepAlive')
+    expect(panel.lifecycle).toBe('onOpen')
     const [button] = manifest.buttons
     expect(button.slot).toBe('mapToolbar')
     expect(button.action.type).toBe('togglePanel')

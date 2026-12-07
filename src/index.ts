@@ -131,7 +131,7 @@ function createSkipPanelPlugin(app: PluginApp): Plugin {
           title: 'Skip',
           type: 'iframe',
           url: SKIP_PANEL_URL,
-          lifecycle: 'keepAlive'
+          lifecycle: 'onOpen'
         },
         {
           id: WIND_STEER_CONFIG_PANEL,
