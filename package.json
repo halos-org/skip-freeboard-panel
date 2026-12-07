@@ -1,6 +1,6 @@
 {
   "name": "@halos-org/skip-freeboard-panel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Signal K server plugin that registers Skip as a Freeboard-SK plotter-extension panel and widgets.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
